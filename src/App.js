@@ -1,32 +1,16 @@
-import logo from './logo.svg';
-import './App.css';
-import TestComponent from "./components/TestComponent";
-
-const Comp = () => {
-  return <p>This is a comp component</p>
-}
+import ProfileCard from './components/ProfileCard';
 
 function App() {
   return (
-    <div className="App" id='root'>
-            <TestComponent />
+      <div className="App">
+        <header style={{ textAlign: 'center', padding: '20px' }}>
+            <h1>Vaiva Raisys (vaivar) - Final Project</h1>
+        </header>
 
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <Comp />
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+        <main>
+          <ProfileCard />
+        </main>
+      </div>
   );
 }
 

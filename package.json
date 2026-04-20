@@ -1,5 +1,6 @@
 {
   "name": "template-react",
+  "homepage": "http://vaivaraisys.github.io/react-final-deliverable",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
